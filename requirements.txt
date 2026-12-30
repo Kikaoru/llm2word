@@ -1,0 +1,4 @@
+beautifulsoup4==4.13.5
+pypandoc_binary==1.17
+pywin32==311
+PySide6-Essentials==6.8.3

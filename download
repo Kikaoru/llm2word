@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+*.log
+*.docx
+*.doc
+*.pdf
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+build/
+dist/
